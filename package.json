@@ -25,7 +25,7 @@
   "workspaces": [
     "apps/*"
   ],
-  "packageManager": "pnpm@10.2.0",
+  "packageManager": "pnpm@10.34.1",
   "volta": {
     "node": "22.13.1"
   },
